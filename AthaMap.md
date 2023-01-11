@@ -1,4 +1,3 @@
-
 | TF Name | Matrix-based Screen | Pattern-based Screen |
 | ----- | ---------- | ----- |
 | _ABF1_ | [ABF1](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ABF1.txt) | - |
@@ -47,17 +46,10 @@
 | _ARR14(2)_ | [ARR14(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ARR14(2).txt) | - |
 | _ARR14(3)_ | [ARR14(3)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ARR14(3).txt) | - |
 | _ARR2_ | - | [ARR2](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/ARR2.txt) |
-| _ATERF1(1)_ | [ATERF1(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATERF1(1).txt) | - |
-| _ATERF1(2)_ | [ATERF1(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATERF1(2).txt) | - |
-| _ATHB1_ | [ATHB1](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB1.txt) | - |
-| _ATHB12_ | [ATHB12](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB12.txt) | - |
-| _ATHB5_ | [ATHB5](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB5.txt) | - |
-| _ATHB51_ | [ATHB51](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB51.txt) | - |
-| _ATHB9_ | [ATHB9](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB9.txt) | - |
-| _ATML1_ | - | [ATML1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/ATML1.txt) |
 | _At1g77200_ | [At1g77200](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/At1g77200.txt) | - |
 | _At4g35610_ | [At4g35610](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/At4g35610.txt) | - |
 | _At5g28300_ | [At5g28300](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/At5g28300.txt) | - |
+| _AtbZIP1_ | - | [AtbZIP1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtbZIP1.txt) |
 | _AtCCA1_ | - | [AtCCA1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtCCA1.txt) |
 | _AtERF-1_ | - | [AtERF-1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtERF-1.txt) |
 | _AtERF-2_ | - | [AtERF-2](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtERF-2.txt) |
@@ -65,8 +57,16 @@
 | _AtERF-4_ | - | [AtERF-4](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtERF-4.txt) |
 | _AtERF-5_ | - | [AtERF-5](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtERF-5.txt) |
 | _AtERF-7_ | - | [AtERF-7](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtERF-7.txt) |
+| _ATERF1(1)_ | [ATERF1(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATERF1(1).txt) | - |
+| _ATERF1(2)_ | [ATERF1(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATERF1(2).txt) | - |
+| _ATHB1_ | [ATHB1](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB1.txt) | - |
+| _ATHB12_ | [ATHB12](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB12.txt) | - |
+| _ATHB5_ | [ATHB5](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB5.txt) | - |
+| _ATHB51_ | [ATHB51](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB51.txt) | - |
+| _ATHB9_ | [ATHB9](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ATHB9.txt) | - |
 | _AtLEC2_ | [AtLEC2](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/AtLEC2.txt) | - |
 | _AtLHY_ | - | [AtLHY](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtLHY.txt) |
+| _ATML1_ | - | [ATML1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/ATML1.txt) |
 | _AtMYB15_ | [AtMYB15](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/AtMYB15.txt) | - |
 | _AtMYB44_ | - | [AtMYB44](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtMYB44.txt) |
 | _AtMYB61_ | [AtMYB61](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/AtMYB61.txt) | - |
@@ -78,8 +78,15 @@
 | _AtSR1_ | - | [AtSR1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtSR1.txt) |
 | _AtTINY2_ | - | [AtTINY2](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtTINY2.txt) |
 | _AtWER_ | - | [AtWER](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtWER.txt) |
-| _AtbZIP1_ | - | [AtbZIP1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/AtbZIP1.txt) |
 | _BZIP12_ | - | [BZIP12](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/BZIP12.txt) |
+| _bZIP19_ | - | [bZIP19](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/bZIP19.txt) |
+| _bZIP23_ | - | [bZIP23](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/bZIP23.txt) |
+| _bZIP60(1)_ | [bZIP60(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP60(1).txt) | - |
+| _bZIP60(2)_ | [bZIP60(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP60(2).txt) | - |
+| _bZIP910(1)_ | [bZIP910(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP910(1).txt) | - |
+| _bZIP910(2)_ | [bZIP910(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP910(2).txt) | - |
+| _bZIP911(1)_ | [bZIP911(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP911(1).txt) | - |
+| _bZIP911(2)_ | [bZIP911(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP911(2).txt) | - |
 | _CAMTA1_ | - | [CAMTA1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/CAMTA1.txt) |
 | _CAMTA2_ | - | [CAMTA2](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/CAMTA2.txt) |
 | _CAMTA3_ | - | [CAMTA3](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/CAMTA3.txt) |
@@ -170,8 +177,8 @@
 | _O2_ | [O2](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/O2.txt) | - |
 | _ORA47(1)_ | [ORA47(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ORA47(1).txt) | - |
 | _ORA47(2)_ | [ORA47(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ORA47(2).txt) | - |
-| _OsCBT_ | [OsCBT](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/OsCBT.txt) | - |
 | _OsbHLH66_ | [OsbHLH66](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/OsbHLH66.txt) | - |
+| _OsCBT_ | [OsCBT](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/OsCBT.txt) | - |
 | _P_ | [P](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/P.txt) | - |
 | _PCF2_ | [PCF2](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/PCF2.txt) | - |
 | _PCF5_ | [PCF5](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/PCF5.txt) | - |
@@ -211,6 +218,9 @@
 | _STY1(2)_ | [STY1(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/STY1(2).txt) | - |
 | _SUP_ | - | [SUP](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/SUP.txt) |
 | _TAC1_ | - | [TAC1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/TAC1.txt) |
+| _TaMYB80_ | [TaMYB80](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TaMYB80.txt) | - |
+| _TaNAC69(1)_ | [TaNAC69(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TaNAC69(1).txt) | - |
+| _TaNAC69(2)_ | [TaNAC69(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TaNAC69(2).txt) | - |
 | _TBF1_ | - | [TBF1](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/TBF1.txt) |
 | _TBP_ | [TBP](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TBP.txt) | - |
 | _TCP11(1)_ | [TCP11(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TCP11(1).txt) | - |
@@ -232,9 +242,6 @@
 | _TOE2(1)_ | [TOE2(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TOE2(1).txt) | - |
 | _TOE2(2)_ | [TOE2(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TOE2(2).txt) | - |
 | _TOE2(3)_ | [TOE2(3)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TOE2(3).txt) | - |
-| _TaMYB80_ | [TaMYB80](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TaMYB80.txt) | - |
-| _TaNAC69(1)_ | [TaNAC69(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TaNAC69(1).txt) | - |
-| _TaNAC69(2)_ | [TaNAC69(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/TaNAC69(2).txt) | - |
 | _WOX13(1)_ | [WOX13(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/WOX13(1).txt) | - |
 | _WOX13(2)_ | [WOX13(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/WOX13(2).txt) | - |
 | _WRI1_ | [WRI1](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/WRI1.txt) | - |
@@ -258,14 +265,6 @@
 | _ZAT18_ | [ZAT18](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ZAT18.txt) | - |
 | _ZAT2_ | [ZAT2](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ZAT2.txt) | - |
 | _ZAT6_ | [ZAT6](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ZAT6.txt) | - |
-| _ZML2_ | - | [ZML2](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/ZML2.txt) |
 | _ZmHOX2a(1)_ | [ZmHOX2a(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ZmHOX2a(1).txt) | - |
 | _ZmHOX2a(2)_ | [ZmHOX2a(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ZmHOX2a(2).txt) | - |
-| _bZIP19_ | - | [bZIP19](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/bZIP19.txt) |
-| _bZIP23_ | - | [bZIP23](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/bZIP23.txt) |
-| _bZIP60(1)_ | [bZIP60(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP60(1).txt) | - |
-| _bZIP60(2)_ | [bZIP60(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP60(2).txt) | - |
-| _bZIP910(1)_ | [bZIP910(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP910(1).txt) | - |
-| _bZIP910(2)_ | [bZIP910(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP910(2).txt) | - |
-| _bZIP911(1)_ | [bZIP911(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP911(1).txt) | - |
-| _bZIP911(2)_ | [bZIP911(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP911(2).txt) | - |
+| _ZML2_ | - | [ZML2](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/ZML2.txt) |
