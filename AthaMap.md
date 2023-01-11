@@ -1,4 +1,4 @@
-| TF Name | Matrix-based Screen | Pattern-based Screen |
+| Transcription Factor Gene Name | Matrix-based Screen | Pattern-based Screen |
 | ----- | ---------- | ----- |
 | _ABF1_ | [ABF1](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/ABF1.txt) | - |
 | _ABI3_ | - | [ABI3](https://github.com/bpucker/AthaMap/blob/main/PatternBasedScreenings/ABI3.txt) |
