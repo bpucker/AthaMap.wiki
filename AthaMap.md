@@ -1,4 +1,3 @@
-# Information per gene
 
 | TF Name | Matrix-based Screen | Pattern-based Screen |
 | ----- | ---------- | ----- |
@@ -270,7 +269,3 @@
 | _bZIP910(2)_ | [bZIP910(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP910(2).txt) | - |
 | _bZIP911(1)_ | [bZIP911(1)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP911(1).txt) | - |
 | _bZIP911(2)_ | [bZIP911(2)](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreenings/bZIP911(2).txt) | - |
-
-
-# References
-Include references here.
