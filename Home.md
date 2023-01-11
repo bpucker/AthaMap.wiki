@@ -1,1 +1,1 @@
-Please visit this website: https://github.com/bpucker/AthaMap/wiki/AthaMap
+Please visit this wiki page to access the AthaMap data: https://github.com/bpucker/AthaMap/wiki/AthaMap
