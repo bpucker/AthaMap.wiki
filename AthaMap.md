@@ -1,3 +1,6 @@
+Instructions: Please select the data set of interest by clicking the respective link below. Since many of these files are large, GitHub might not be able to provide a preview. Nevertheless, it is possible to display the file content in the browser by clicking the "view raw" link that should appear at the top of the page in these cases.
+
+
 | TF Name | Matrix-based Screen | Pattern-based Screen |
 | ----- | ---------- | ----- |
 | _ABF1_ | [ABF1](https://github.com/bpucker/AthaMap/blob/main/MatrixBasedScreeningsHTML/ABF1.txt) | - |
